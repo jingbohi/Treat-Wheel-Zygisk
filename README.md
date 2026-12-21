@@ -1,5 +1,12 @@
 # ReZygisk's Treat Wheel
 
+> [!NOTE]
+> **jingbohi fork** — maintained for the [Mi 10S Droidspaces kernel](https://github.com/jingbohi/mi10s-droidspaces-kernel) setup.
+>
+> - Patched build: [`v0.0.11-patched`](https://github.com/jingbohi/Treat-Wheel-Zygisk/releases/tag/v0.0.11-patched) on branch [`fix/0.0.11-zygote-pid-mnt-cache`](https://github.com/jingbohi/Treat-Wheel-Zygisk/tree/fix/0.0.11-zygote-pid-mnt-cache). It fixes a startup crash after zygote restart by refreshing the companion process's cached Bionic TLS `mnt_line` pointer when the zygote PID changes.
+> - Companion module in the same Mi 10S setup: [VINTF Kernel Config (SYSVIPC + IPv6 NAT)](https://github.com/jingbohi/vintf-kernel-config), required when the kernel is built with `enable_sysvipc_ipv6nat=1`.
+> - Upstream project: [PerformanC/Treat-Wheel-Zygisk](https://github.com/PerformanC/Treat-Wheel-Zygisk). This fork remains licensed under AGPL-3.0.
+
 World's most advanced and simplest general purpose root module.
 
 ## Features
